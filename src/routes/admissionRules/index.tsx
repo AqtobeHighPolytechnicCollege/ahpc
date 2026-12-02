@@ -15,8 +15,8 @@ const CONTACT_CENTER = { display: '1414', href: 'tel:1414' }
 const EGOV_URL = 'https://egov.kz'
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('admissionRules');
-    usePageTitle(t('admissionRules'), [i18n.language, t]);
+    const { t } = useTranslation('admissionRules');
+    usePageTitle(t('admissionRules'));
 
     const docs = t('docs', { returnObjects: true }) as string[]
     const ways = t('details.ways.items', { returnObjects: true }) as string[]

@@ -16,10 +16,9 @@ export default function News () {
     useEffect(() => {
         fetchNewsList(currentLang)
             .then((data) => {
-                console.log('Данные новостей:', data);
                 setNewsList(data)
             })
-            .catch((error) => setError('Ошибка при загрузке новостей'));
+            .catch(() => setError('Ошибка при загрузке новостей'));
     }, [currentLang]);
 
     if (error) return <div className={styles.newsError}><h1>500</h1><h2>{error}</h2></div>;
@@ -31,7 +30,7 @@ export default function News () {
                 <h1>{t('news')}</h1>
                 <div className={styles.newsContent}>
                     <div className={styles.newsList}>
-                        {newsList.slice(0, 4).map((item) => {
+                        {newsList.slice(0, 4).map((item: any) => {
                             const {id} = item;
 
                             // Получаем URL фото с учетом разных вариантов структуры
@@ -54,14 +53,13 @@ export default function News () {
                             }
 
                             const imageName = photoData?.name || photoData?.[0]?.name || 'news image';
-                            const article = item.article || item.article || '';
-                            const itemDate = item.date || item.date || '';
+                            const itemDate = item.date || '';
                             const shortDescription = item.short_description || item.short_description || '';
                             const title = item.title || '';
                             const nid = item.documentId;
 
                             return <div className={styles.newsCard} key={id}>
-                                <Link to={`/news/${nid}`}>
+                                <Link to={`/news/${nid}` as any}>
                                     <div className={styles.newsSplit}>
                                         <div className={styles.newsInfo}>
                                             <div className={styles.newsTime}>{itemDate}</div>

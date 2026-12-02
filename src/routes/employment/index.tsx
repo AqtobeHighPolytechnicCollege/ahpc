@@ -8,8 +8,8 @@ export const Route = createFileRoute('/employment/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('employemnt');
-    usePageTitle(t('employemnt'),[i18n.language, t]);
+    const { t } = useTranslation('employemnt');
+    usePageTitle(t('employemnt'));
 
     const employmentData = [
         { year: '2016-2017', graduates: 409, employed: 391, rate: 96 },

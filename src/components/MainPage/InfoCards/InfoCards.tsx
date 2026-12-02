@@ -1,12 +1,12 @@
-import { useEffect, useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
 import styles from './InfoCards.module.css';
 import {useTranslation} from "react-i18next";
 
-function animateValue(ref, end, duration) {
+function animateValue(ref: React.RefObject<HTMLElement | null>, end: number, duration: number) {
     let start = 0;
-    let startTime = null;
+    let startTime: number | null = null;
 
-    const step = (timestamp) => {
+    const step = (timestamp: number) => {
         if (!startTime) startTime = timestamp;
         const progress = Math.min((timestamp - startTime) / duration, 1);
         const value = Math.floor(progress * (end - start) + start);
@@ -25,7 +25,7 @@ export default function InfoCards() {
     const studentsRef = useRef(null);
     const graduatesRef = useRef(null);
     const specialtiesRef = useRef(null);
-    const { t, i18n } = useTranslation();
+    const { t } = useTranslation();
 
     useEffect(() => {
         animateValue(studentsRef, 2359 , 700);

@@ -8,8 +8,8 @@ export const Route = createFileRoute('/studentLive/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('studentLive');
-    usePageTitle(t('studentLive'),[i18n.language, t]);
+    const { t } = useTranslation('studentLive');
+    usePageTitle(t('studentLive'));
 
     const clubs = [
         {

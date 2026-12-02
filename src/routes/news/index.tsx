@@ -138,7 +138,7 @@ function NewsPage() {
                                     </div>
                                     <div className={styles.newsRightInfoDown}>
                                         <div className={styles.newsButton}>
-                                            <Link to={`/news/${nid}`}>
+                                            <Link to={`/news/${nid}` as any}>
                                                 {t('Read')}
                                             </Link>
                                         </div>

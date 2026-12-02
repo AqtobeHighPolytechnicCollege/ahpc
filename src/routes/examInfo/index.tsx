@@ -32,14 +32,14 @@ interface Exam {
 
 function RouteComponent() {
     const { t, i18n } = useTranslation('examInfo');
-    usePageTitle(t('examInfo'),[i18n.language, t]);
+    usePageTitle(t('examInfo'));
 
     const [exams, setExams] = useState<Exam[]>([]);
     const [loading, setLoading] = useState(true);
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedDate, setSelectedDate] = useState('');
     const [visibleCount, setVisibleCount] = useState(6); // Количество видимых экзаменов
-    const targetRef = useRef(null);
+    const targetRef = useRef<HTMLElement>(null);
 
     const scrollToExam = () => {
         targetRef.current?.scrollIntoView({

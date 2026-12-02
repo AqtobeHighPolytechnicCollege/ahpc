@@ -98,8 +98,8 @@ const courses: Course[] = [
 const sumPlaces = (list: Vacancy[]) => list.reduce((acc, item) => acc + item.places, 0)
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('vacancies');
-    usePageTitle(t('vacancies'), [i18n.language, t]);
+    const { t } = useTranslation('vacancies');
+    usePageTitle(t('vacancies'));
 
     const totalPlaces = courses.reduce((acc, c) => acc + sumPlaces(c.vacancies), 0)
     const date = t('orderDate')

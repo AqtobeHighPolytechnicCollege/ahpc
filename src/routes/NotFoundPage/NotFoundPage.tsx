@@ -1,11 +1,10 @@
 // src/routes/NotFoundPage/NotFoundPage.tsx
 
-import React from 'react'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import styles from './NotFoundPage.module.css'
 
 export const Route = createFileRoute('/NotFoundPage/NotFoundPage')({
-    component: RouteComponent,
+    component: NotFoundPage,
 })
 
 export default function NotFoundPage() {

@@ -12,7 +12,7 @@ export const Route = createFileRoute('/news/$newsId')({
 });
 
 function NewsDetail() {
-    const {t, i18n} = useTranslation();
+    const { i18n } = useTranslation();
     const { newsId } = useParams({ strict: false });
     const [news, setNews] = useState<any>(null);
     const [error, setError] = useState<string | null>(null);
@@ -55,9 +55,8 @@ function NewsDetail() {
 
     const imageName = photoData?.name || photoData?.[0]?.name || 'news image';
     const title = news.title || '';
-    const itemDate = news.date || news.date || '';
-    const shortDescription = news.short_description || news.Short_description || '';
-    const article = news.arcticle || news.arcticle || '';
+    const itemDate = news.date || '';
+    const article = news.arcticle || '';
 
     return (
         <div className={styles.newsContainer}>

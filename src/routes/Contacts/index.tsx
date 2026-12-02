@@ -9,7 +9,7 @@ export const Route = createFileRoute('/Contacts/')({
 
 function RouteComponent() {
     usePageTitle('Контакты');
-    const { t, i18n } = useTranslation('contacts');
+    const { t } = useTranslation('contacts');
   return <>
       <div className={styles.headContent}>
           <div className={styles.headContentHashtag}>

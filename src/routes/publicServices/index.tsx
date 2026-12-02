@@ -26,8 +26,8 @@ const services: PublicService[] = [
 ]
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('publicServices');
-    usePageTitle(t('publicServices'), [i18n.language, t]);
+    const { t } = useTranslation('publicServices');
+    usePageTitle(t('publicServices'));
 
     return (
         <>

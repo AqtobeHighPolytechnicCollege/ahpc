@@ -3,9 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 
 export default function Partners() {
-    const { t, i18n } = useTranslation('partners');
-    const currentLang = i18n.language;
-    const [hoveredCard, setHoveredCard] = useState(null);
+    const { t } = useTranslation('partners');
+    const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
     const partners = [
         { filename: 'astanaHub.png', name: 'Astana Hub' },

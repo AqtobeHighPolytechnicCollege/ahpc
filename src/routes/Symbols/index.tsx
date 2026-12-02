@@ -9,7 +9,7 @@ export const Route = createFileRoute('/Symbols/')({
 
 function RouteComponent() {
 
-    const { t, i18n } = useTranslation('sybmols');
+    const { t } = useTranslation('sybmols');
   return (
     <>
         <div className={styles.headContent}>

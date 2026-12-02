@@ -28,8 +28,8 @@ const specialties: Specialty[] = [
 ]
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('specials');
-    usePageTitle(t('specials'), [i18n.language, t]);
+    const { t } = useTranslation('specials');
+    usePageTitle(t('specials'));
 
     return (
         <>

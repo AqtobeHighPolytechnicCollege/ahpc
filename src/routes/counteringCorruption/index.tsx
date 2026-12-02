@@ -8,7 +8,7 @@ export const Route = createFileRoute('/counteringCorruption/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('counteringCorruption');
+    const { t } = useTranslation('counteringCorruption');
     usePageTitle(t('counteringCorruption'));
     return <>
         <div className={styles.headContent}>

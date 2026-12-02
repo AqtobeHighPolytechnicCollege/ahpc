@@ -1,6 +1,7 @@
 // src/routes/CollegeManagement/CollegeManagement.tsx
 import { createFileRoute } from '@tanstack/react-router'
-import { useState, FC } from 'react'
+import { useState } from 'react'
+import type { FC } from 'react'
 import { useTranslation } from 'react-i18next';
 import styles from './CollegeManagement.module.css'
 
@@ -93,7 +94,7 @@ const PersonModal: FC<PersonModalProps> = ({ person, onClose }) => {
                                     ))}
                                 </ul>
                             ) : (
-                                <p className={styles.sectionText}>{graduationYear as string}</p>
+                                <p className={styles.sectionText}>{graduationYear as unknown as string}</p>
                             )}
                         </div>
 
@@ -107,7 +108,7 @@ const PersonModal: FC<PersonModalProps> = ({ person, onClose }) => {
                                         ))}
                                     </ul>
                                 ) : (
-                                    <p className={styles.sectionText}>{specialty as string}</p>
+                                    <p className={styles.sectionText}>{specialty as unknown as string}</p>
                                 )}
                             </div>
                         )}
@@ -122,7 +123,7 @@ const PersonModal: FC<PersonModalProps> = ({ person, onClose }) => {
                                         ))}
                                     </ul>
                                 ) : (
-                                    <p className={styles.sectionText}>{qualification as string}</p>
+                                    <p className={styles.sectionText}>{qualification as unknown as string}</p>
                                 )}
                             </div>
                         )}
@@ -138,7 +139,7 @@ const PersonModal: FC<PersonModalProps> = ({ person, onClose }) => {
                             <div className={styles.section}>
                                 <h3 className={styles.sectionTitle}>{t('achievements')}</h3>
                                 <ul className={styles.achievementsList}>
-                                    {achievements.map((item: string, idx: number) => (
+                                    {(achievements as any[]).map((item, idx: number) => (
                                         <li key={idx}>{item}</li>
                                     ))}
                                 </ul>

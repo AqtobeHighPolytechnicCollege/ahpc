@@ -13,7 +13,7 @@ const langs = {
 
 export default function Header() {
     const { i18n: i18 } = useTranslation();
-    const { t, i18n } = useTranslation('navbar');
+    const { t } = useTranslation('navbar');
     const currentLang = i18.language;
     const [scrolled, setScrolled] = useState(false);
     const [menuOpen, setMenuOpen] = useState(false);
@@ -220,7 +220,7 @@ export default function Header() {
                     <div className="menu-section">
                         <h2>{t('employment')}</h2>
                         <ul onClick={toggleMenu}>
-                            <li><Link to="/WorldSkills">{t('worldSkills')}</Link></li>
+                            <li><Link to="/worldSkills">{t('worldSkills')}</Link></li>
                             <li><Link to="/employment">{t('employment')}</Link></li>
                             <li><Link to="/practice">{t('practice')}</Link></li>
                             <li><Link to="/ourGraduates">{t('ourGraduates')}</Link></li>

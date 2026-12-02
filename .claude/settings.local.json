@@ -39,7 +39,9 @@
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\" -Recurse -File)",
       "Bash(Select-Object -First 50)",
       "Bash(Format-Table FullName)",
-      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\" -Recurse | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\('C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\\\\', ''\\) })"
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\" -Recurse | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\('C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\\\\', ''\\) })",
+      "Bash(git stash *)",
+      "Bash(echo \"EXIT CODE: $?\")"
     ]
   }
 }

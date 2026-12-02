@@ -8,7 +8,7 @@ export const Route = createFileRoute('/companyReviews/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('companyReviews');
+    const { t } = useTranslation('companyReviews');
     usePageTitle('Отзывы предприятий');
     return <>
         <div className={styles.headContent}>

@@ -9,7 +9,7 @@ export const Route = createFileRoute('/media/')({
 
 function RouteComponent() {
     usePageTitle('СМИ о нас');
-    const { t, i18n } = useTranslation('media');
+    const { t } = useTranslation('media');
 
     // Пример данных для новостных карточек
     const newsItems = [

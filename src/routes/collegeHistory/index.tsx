@@ -8,7 +8,7 @@ export const Route = createFileRoute('/collegeHistory/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('collegeHistory');
+    const { t } = useTranslation('collegeHistory');
     usePageTitle('История колледжа');
     return (
         <>

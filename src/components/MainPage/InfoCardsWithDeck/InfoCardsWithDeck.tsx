@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 export default function InfoCardsWithDeck() {
 
-    const { t, i18n } = useTranslation('home');
+    const { t } = useTranslation('home');
 
     const infoCards = [
         {

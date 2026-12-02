@@ -8,8 +8,8 @@ export const Route = createFileRoute('/documents/')({
 })
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('documents');
-    usePageTitle(t('documents'),[i18n.language, t]);
+    const { t } = useTranslation('documents');
+    usePageTitle(t('documents'));
     return <>
         <div className={styles.headContent}>
             <div className={styles.headContentHashtag}>

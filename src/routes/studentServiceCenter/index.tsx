@@ -48,8 +48,8 @@ type TermItem = { label?: string; value: string; text?: string }
 
 
 function RouteComponent() {
-  const { t, i18n } = useTranslation('studentServiceCenter');
-  usePageTitle(t('pageTitle'), [i18n.language, t]);
+  const { t } = useTranslation('studentServiceCenter');
+  usePageTitle(t('pageTitle'));
 
   return (
       <>

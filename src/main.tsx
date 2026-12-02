@@ -39,7 +39,7 @@ if (rootElement && !rootElement.innerHTML) {
   root.render(
     <StrictMode>
       <TanstackQuery.Provider>
-        <MantineProvider withGlobalStyles withNormalizeCSS>
+        <MantineProvider>
         <RouterProvider router={router} />
         </MantineProvider>
       </TanstackQuery.Provider>

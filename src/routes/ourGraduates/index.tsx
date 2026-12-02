@@ -59,8 +59,8 @@ const graduateYears = [
 const totalGraduates = graduatesData.reduce((sum, item) => sum + item.count, 0);
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('ourGraduates');
-    usePageTitle(t('ourGraduates'),[i18n.language, t]);
+    const { t } = useTranslation('ourGraduates');
+    usePageTitle(t('ourGraduates'));
 
     const graduatesFromLocale = t('graduates', { returnObjects: true }) as Array<{name: string, position: string}>;
     const successfulGraduates = graduatesFromLocale.map((graduate, index) => ({

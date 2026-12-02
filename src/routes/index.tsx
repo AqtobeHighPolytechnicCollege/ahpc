@@ -27,42 +27,6 @@ export const Route = createFileRoute('/')({
     },
 });
 
-// Компонент для эффекта расыпанной мозаики с квадратами
-function ScatteredMosaicEffect({ type }: { type: 'afterAnniversary' | 'beforeNews' | 'afterNews' }) {
-    // Генерируем случайные высоты для квадратов
-    const squareCount = 60; // Фиксированное количество для стабильности
-    const heights = Array.from({ length: squareCount }, () =>
-        Math.floor(Math.random() * 50) + 20 // Высота от 20px до 70px
-    );
-
-    const getClassName = () => {
-        switch(type) {
-            case 'afterAnniversary':
-                return 'mosaicAfterAnniversary';
-            case 'beforeNews':
-                return 'mosaicBeforeNews';
-            case 'afterNews':
-                return 'mosaicAfterNews';
-            default:
-                return '';
-        }
-    };
-
-    return (
-        <div className={`${styles.mosaicTop} ${getClassName()}`}>
-            {heights.map((height, index) => (
-                <div
-                    key={index}
-                    className={styles.mosaicSquare}
-                    style={{
-                        height: `${height}px`,
-                        animationDelay: `${index * 0.05}s`
-                    }}
-                />
-            ))}
-        </div>
-    );
-}
 
 
 
@@ -73,11 +37,7 @@ function ScatteredMosaicEffect({ type }: { type: 'afterAnniversary' | 'beforeNew
 
 function HomePage() {
     usePageTitle('Главная')
-    const { t, i18n } = useTranslation();
-
-    const scrollToSection = (id: string) => {
-        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-    };
+    const { t } = useTranslation();
 
     return (
         <>

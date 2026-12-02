@@ -9,7 +9,7 @@ export const Route = createFileRoute('/charter/')({
 
 function RouteComponent() {
     usePageTitle('Устав колледжа');
-    const { t, i18n } = useTranslation('charter');
+    const { t } = useTranslation('charter');
 
     const handleDownloadPDF = () => {
         // Создаем ссылку для скачивания PDF

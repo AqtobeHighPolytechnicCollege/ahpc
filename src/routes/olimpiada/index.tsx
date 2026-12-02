@@ -282,8 +282,8 @@ function WinnersSection({
 }
 
 function RouteComponent() {
-    const { t, i18n } = useTranslation('olimpiada')
-    usePageTitle(t('pageTitle'), [i18n.language, t])
+    const { t } = useTranslation('olimpiada')
+    usePageTitle(t('pageTitle'))
 
     const firstUrl  = (name: string) => `/documents/olimpiada/${enc('1 диплом')}/${enc('1 диплом')}/${enc(name)}.pdf`
     const secondUrl = (name: string) => `/documents/olimpiada/${enc('2 диплом')}/${enc('2 диплом')}/${enc(name)}.pdf`
