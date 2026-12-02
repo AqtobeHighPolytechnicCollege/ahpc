@@ -14,7 +14,7 @@ export default function AnniversarySection() {
         return (
             <section className={styles.anniversarySection}>
                 <div className={styles.anniversaryLogo}>
-                    <img src={'/img/60years/60years_logo.png'} />
+                    <img src={'/img/60years/60years_logo.png'} alt={t('anniversaryLogoAlt')} width={180} height={180} loading="lazy" decoding="async" />
                     <div className={styles.anniversaryLogo__Text}>
                         <span className={styles.anniversaryLogo__Text__Item}>{t('aqtobeHigher')}</span>
                         <span className={styles.anniversaryLogo__Text__Item}>{t('polytechnic')}</span>

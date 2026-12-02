@@ -132,6 +132,15 @@ nav.scrolled .logo img {
     align-items: center;
     justify-content: center;
     padding: 10px;
+    background: none;
+    border: none;
+    outline: none;
+}
+
+.hamburgerMenu:focus-visible {
+    outline: 2px solid #0025A1;
+    outline-offset: 2px;
+    border-radius: 4px;
 }
 
 .hamburger-icon {

@@ -39,6 +39,7 @@ import ruVacancies from '../locales/ru/vacancies.json'
 import ruPublicServices from '../locales/ru/publicServices.json'
 import ruStudentServiceCenter from '../locales/ru/studentServiceCenter.json'
 import ruDirectorBlog from '../locales/ru/directorBlog.json'
+import ruCollegeMission from '../locales/ru/collegeMission.json'
 import kzHome from '../locales/kz/home.json'
 import kzNews from '../locales/kz/news.json'
 import kzReviews from '../locales/kz/reviews.json'
@@ -77,6 +78,7 @@ import kzVacancies from '../locales/kz/vacancies.json'
 import kzPublicServices from '../locales/kz/publicServices.json'
 import kzStudentServiceCenter from '../locales/kz/studentServiceCenter.json'
 import kzDirectorBlog from '../locales/kz/directorBlog.json'
+import kzCollegeMission from '../locales/kz/collegeMission.json'
 import enHome from '../locales/en/home.json'
 import enNews from '../locales/en/news.json'
 import enReviews from '../locales/en/reviews.json'
@@ -115,6 +117,7 @@ import enVacancies from '../locales/en/vacancies.json'
 import enPublicServices from '../locales/en/publicServices.json'
 import enStudentServiceCenter from '../locales/en/studentServiceCenter.json'
 import enDirectorBlog from '../locales/en/directorBlog.json'
+import enCollegeMission from '../locales/en/collegeMission.json'
 
 i18n
     .use(initReactI18next)
@@ -158,7 +161,8 @@ i18n
                 vacancies: ruVacancies,
                 publicServices: ruPublicServices,
                 studentServiceCenter: ruStudentServiceCenter,
-                directorBlog: ruDirectorBlog
+                directorBlog: ruDirectorBlog,
+                collegeMission: ruCollegeMission
             },
             'kk': {
                 home: kzHome,
@@ -198,7 +202,8 @@ i18n
                 vacancies: kzVacancies,
                 publicServices: kzPublicServices,
                 studentServiceCenter: kzStudentServiceCenter,
-                directorBlog: kzDirectorBlog
+                directorBlog: kzDirectorBlog,
+                collegeMission: kzCollegeMission
             },
             en: {
                 home: enHome,
@@ -238,7 +243,8 @@ i18n
                 vacancies: enVacancies,
                 publicServices: enPublicServices,
                 studentServiceCenter: enStudentServiceCenter,
-                directorBlog: enDirectorBlog
+                directorBlog: enDirectorBlog,
+                collegeMission: enCollegeMission
             }
         },
         lng: 'ru',
@@ -246,7 +252,7 @@ i18n
         ns: ['home', 'about', 'reviews', 'partners', 'footer', 'departments', 'collegeManagement', 'sybmols','contacts','companyReviews','charter',
             'collegeHistory', 'counteringCorruption','graduateReviews','media','orders','admissionRules', 'dormitory','specials',
         'schedule','examInfo', 'scholarship','studentLive','correspondence','license','worldSkills','employemnt','dualEducation',
-        'practice', 'ourGraduates','alumniAssoctiation', 'navbar','documents','olimpiada','vacancies','publicServices','studentServiceCenter','directorBlog'],
+        'practice', 'ourGraduates','alumniAssoctiation', 'navbar','documents','olimpiada','vacancies','publicServices','studentServiceCenter','directorBlog','collegeMission'],
 
         defaultNS: 'home',
         interpolation: {

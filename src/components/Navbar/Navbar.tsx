@@ -65,7 +65,13 @@ export default function Header() {
     return (
         <>
             <nav className={scrolled ? 'scrolled' : ''}>
-                <div className="hamburgerMenu" onClick={toggleMenu}>
+                <button
+                    className="hamburgerMenu"
+                    onClick={toggleMenu}
+                    aria-label={menuOpen ? t('closeMenu') : t('openMenu')}
+                    aria-expanded={menuOpen}
+                    aria-controls="fullscreen-menu"
+                >
                     <svg
                         width="59"
                         height="38"
@@ -73,6 +79,7 @@ export default function Header() {
                         fill="none"
                         xmlns="http://www.w3.org/2000/svg"
                         className={`hamburger-icon ${menuOpen ? 'open' : ''}`}
+                        aria-hidden="true"
                     >
                         <path d="M55 8C57.2091 8 59 6.20914 59 4C59 1.79086 57.2091 0 55 0V8ZM0 4V8H55V4V0H0V4Z"
                               fill="#000E3B"/>
@@ -83,17 +90,17 @@ export default function Header() {
                             d="M30 38C32.2091 38 34 36.2091 34 34C34 31.7909 32.2091 30 30 30V38ZM0 34V38H30V34V30H0V34Z"
                             fill="#000E3B"/>
                     </svg>
-                </div>
+                </button>
 
                 <div className="logo">
                     <Link className="logo" to={`/`}>
-                        <img src="/img/logo.png" alt="Logoh"/>
+                        <img src="/img/logo.png" alt="Актюбинский высший политехнический колледж" width={60} height={60} />
                     </Link>
                 </div>
 
                 <div className="lang-switch">
-                    <BviButton>
-                        <svg width="28" height="20" viewBox="0 0 28 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <BviButton aria-label={t('accessibleVersion')}>
+                        <svg width="28" height="20" viewBox="0 0 28 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                             <path d="M14 0C7.636 0 2.258 4.058 0 10C2.258 15.942 7.636 20 14 20C20.364 20 25.742 15.942 28 10C25.742 4.058 20.364 0 14 0ZM14 16.667C10.318 16.667 7.333 13.682 7.333 10C7.333 6.318 10.318 3.333 14 3.333C17.682 3.333 20.667 6.318 20.667 10C20.667 13.682 17.682 16.667 14 16.667ZM14 6C11.794 6 10 7.794 10 10C10 12.206 11.794 14 14 14C16.206 14 18 12.206 18 10C18 7.794 16.206 6 14 6Z" fill="#000E3B"/>
                         </svg>
                     </BviButton>
@@ -142,8 +149,8 @@ export default function Header() {
                 </div>
             </nav>
 
-            <div className={`fullscreen-menu ${menuOpen ? 'show' : ''}`}>
-                <button className="close-btn" onClick={toggleMenu}>×</button>
+            <div id="fullscreen-menu" className={`fullscreen-menu ${menuOpen ? 'show' : ''}`} role="navigation" aria-label={t('mainMenu')}>
+                <button className="close-btn" onClick={toggleMenu} aria-label={t('closeMenu')}>×</button>
                 {<div className="menu-content">
                     <div className="menu-section">
                         <div className='menu-section-header'>
@@ -163,6 +170,7 @@ export default function Header() {
                         </div>
                         <ul onClick={toggleMenu}>
                             <li><Link to="/directorBlog">{t('directorBlog')}</Link></li>
+                            <li><Link to="/collegeMission">{t('collegeMission')}</Link></li>
                             <li><Link to="/CollegeManagement">{t('collegeManagement')}</Link></li>
                             <li><Link to="/companyReviews">{t('companyReviews')}</Link></li>
                             <li><Link to="/Symbols">{t('symbols')}</Link></li>

@@ -1,28 +1,28 @@
 {
-    "directorBlogTag": "Director's Blog",
-    "directorBlogTitle": "Director's Blog",
-    "directorBlogDesc": "Learn about college life, ask the director a question and find answers to frequently asked questions.",
-    "directorBlogBtn": "Go to Blog",
-    "hello": "Hello!",
-    "welcome": "Welcome to the app",
-    "heading": "AKTOBE HIGHER POLYTECHNIC COLLEGE",
-    "aqtobeHigher": "AKTOBE HIGHER",
-    "polytechnic": "POLYTECHNIC",
-    "college": "COLLEGE",
-    "hashtag": "#polytechTheBest#polytechBest#aktobePolytech",
-    "news": "News",
-    "abiturient": "To the applicant/To the student",
-    "review": "Review",
-    "partners": "Partners",
-    "collegeInKz": "College in Kazakhstan",
-    "students": "Students",
-    "graduates": "Graduates",
-    "specialties": "specialties",
-    "watchAll": "Watch all",
-    "quote": "Where there is a desire for knowledge, the future is always born.",
-    "point1": "The first in the region in",
-    "point2": "Graduates employed",
-    "point3": "More graduates employed.",
+  "directorBlogTag": "Director's Blog",
+  "directorBlogTitle": "Director's Blog",
+  "directorBlogDesc": "Learn about college life, ask the director a question and find answers to frequently asked questions.",
+  "directorBlogBtn": "Go to Blog",
+  "hello": "Hello!",
+  "welcome": "Welcome to the app",
+  "heading": "AKTOBE HIGHER POLYTECHNIC COLLEGE",
+  "aqtobeHigher": "AKTOBE HIGHER",
+  "polytechnic": "POLYTECHNIC",
+  "college": "COLLEGE",
+  "hashtag": "#polytechTheBest#polytechBest#aktobePolytech",
+  "news": "News",
+  "abiturient": "To the applicant/To the student",
+  "review": "Review",
+  "partners": "Partners",
+  "collegeInKz": "College in Kazakhstan",
+  "students": "Students",
+  "graduates": "Graduates",
+  "specialties": "specialties",
+  "watchAll": "Watch all",
+  "quote": "Where there is a desire for knowledge, the future is always born.",
+  "point1": "The first in the region in",
+  "point2": "Graduates employed",
+  "point3": "More graduates employed.",
   "infoCards": {
     "education": {
       "title": "Quality Education",
@@ -101,7 +101,11 @@
         "author": "Gubanov Vladimir Konstantinovich",
         "role": "Director of LLP \"Khimstroy - Aktobe\""
       }
-    }
+    },
+    "review": "Review",
+    "of": "of",
+    "prevReview": "Previous review",
+    "nextReview": "Next review"
   },
   "bvi": {
     "button": "Visually impaired mode",
@@ -126,6 +130,6 @@
     "l-s-1": "1px",
     "l-s-15": "1.5px",
     "l-s-2": "2px"
-  }
+  },
+  "anniversaryLogoAlt": "60 years of Aktobe Higher Polytechnic College"
 }
-  

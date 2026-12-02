@@ -36,5 +36,10 @@
   "vacancies": "Vacancies",
   "publicServices":"Public services",
   "studentServiceCenter": "Student service center",
-  "directorBlog": "Director's Blog"
+  "directorBlog": "Director's Blog",
+  "collegeMission": "College Mission",
+  "accessibleVersion": "Version for the visually impaired",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "mainMenu": "Main menu"
 }

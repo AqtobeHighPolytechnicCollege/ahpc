@@ -39,28 +39,28 @@ export default function InfoCards() {
 
             <div className={styles.cardsItem}>
                 <div className={styles.itemTitle}>
-                    <h2 ref={studentsRef}>0</h2>
+                    <span ref={studentsRef} aria-label="2359 студентов">0</span>
                 </div>
                 <div className={styles.itemSubtitle}>
-                    <h4>{t('students')}</h4>
+                    <p>{t('students')}</p>
                 </div>
             </div>
 
             <div className={styles.cardsItem}>
                 <div className={styles.itemTitle}>
-                    <h2 ref={graduatesRef}>0</h2>
+                    <span ref={graduatesRef} aria-label="20000 выпускников">0</span>
                 </div>
                 <div className={styles.itemSubtitle}>
-                    <h4>{t('graduates')}</h4>
+                    <p>{t('graduates')}</p>
                 </div>
             </div>
 
             <div className={styles.cardsItem}>
                 <div className={styles.itemTitle}>
-                    <h2 ref={specialtiesRef}>0</h2>
+                    <span ref={specialtiesRef} aria-label="12 специальностей">0</span>
                 </div>
                 <div className={styles.itemSubtitle}>
-                    <h4>{t('specialties')}</h4>
+                    <p>{t('specialties')}</p>
                 </div>
             </div>
         </div>

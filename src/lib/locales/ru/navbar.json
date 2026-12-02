@@ -36,5 +36,10 @@
   "vacancies": "Вакатные места",
   "publicServices": "Государственные услуги",
   "studentServiceCenter": "Центр обслуживания студентов",
-  "directorBlog": "Блог директора"
+  "directorBlog": "Блог директора",
+  "collegeMission": "Миссия колледжа",
+  "accessibleVersion": "Версия для слабовидящих",
+  "openMenu": "Открыть меню",
+  "closeMenu": "Закрыть меню",
+  "mainMenu": "Главное меню"
 }

@@ -24,11 +24,26 @@
     color: #00165D;
 }
 
+.itemTitle span {
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: inherit;
+}
+
 .itemSubtitle {
     font-size: clamp(16px, 3vw, 30px);
     font-family: 'Inter', sans-serif;
     font-weight: 100;
     color: #00165D;
+}
+
+.itemSubtitle p {
+    font-size: inherit;
+    font-family: inherit;
+    font-weight: inherit;
+    color: inherit;
+    margin: 0;
 }
 
 

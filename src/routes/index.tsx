@@ -113,6 +113,10 @@ function HomePage() {
                         className={styles.directorBlogPhoto}
                         src="/img/collegeManagement/Zhetkergenkyzy_Nurgul.png"
                         alt={t('directorBlogTitle')}
+                        width={300}
+                        height={380}
+                        loading="lazy"
+                        decoding="async"
                     />
                     <div className={styles.directorBlogContent}>
                         <span className={styles.directorBlogTag}>{t('directorBlogTag')}</span>

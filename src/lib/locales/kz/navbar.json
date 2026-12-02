@@ -36,5 +36,10 @@
   "vacancies": "Бос орындар",
   "publicServices": "Мемлекеттік қызметтер",
   "studentServiceCenter": "Студенттерге қызмет көрсету орталығы",
-  "directorBlog": "Директор блогы"
+  "directorBlog": "Директор блогы",
+  "collegeMission": "Колледждің миссиясы",
+  "accessibleVersion": "Нашар көретіндерге арналған нұсқа",
+  "openMenu": "Мәзірді ашу",
+  "closeMenu": "Мәзірді жабу",
+  "mainMenu": "Басты мәзір"
 }

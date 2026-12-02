@@ -1,0 +1,241 @@
+.headContent {
+    height: 100vh;
+    background-image: url('/img/bg_layout.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+    border-bottom: 1px solid #0025A1;
+}
+
+.headContentHashtag {
+    margin-top: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.headContentHashtag h1 {
+    font-size: 90px;
+    color: #000E3B;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    line-height: 1;
+    text-align: center;
+}
+
+/* ===== MISSION SECTION ===== */
+.missionSection {
+    padding: 7rem 5rem;
+    background: #fff;
+}
+
+.missionInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.missionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0025A1;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 0 0 20px;
+}
+
+.missionHeading {
+    font-size: 52px;
+    font-weight: 800;
+    color: #000E3B;
+    font-family: 'Inter', sans-serif;
+    margin: 0 0 36px;
+    line-height: 1.1;
+}
+
+.missionBody {
+    border-left: 3px solid #000E3B;
+    padding-left: 28px;
+}
+
+.missionText {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.8;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+}
+
+.missionRight {
+    padding-top: 8px;
+}
+
+.missionRightLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0025A1;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 0 0 32px;
+}
+
+.valuesList {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.valueItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.valueItem:first-child {
+    border-top: 1px solid #e0e0e0;
+}
+
+.valueNumber {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0025A1;
+    letter-spacing: 1px;
+    min-width: 28px;
+    padding-top: 2px;
+}
+
+.valueContent h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #000E3B;
+    font-family: 'Inter', sans-serif;
+    margin: 0 0 6px;
+}
+
+.valueContent p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.65;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== PILLARS SECTION ===== */
+.pillarsSection {
+    padding: 7rem 5rem;
+    background: #f5f5f5;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.pillarsInner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sectionHeading {
+    font-size: 52px;
+    font-weight: 800;
+    color: #000E3B;
+    font-family: 'Inter', sans-serif;
+    margin: 0 0 50px;
+    line-height: 1;
+}
+
+.pillarsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: #d0d0d0;
+    border: 1px solid #d0d0d0;
+}
+
+.pillarCard {
+    background: #fff;
+    padding: 40px 36px;
+}
+
+.pillarIndex {
+    font-size: 11px;
+    font-weight: 700;
+    color: #0025A1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.pillarCard h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000E3B;
+    font-family: 'Inter', sans-serif;
+    margin: 0 0 14px;
+    line-height: 1.2;
+}
+
+.pillarCard p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+    .missionSection,
+    .pillarsSection {
+        padding: 5rem 3rem;
+    }
+
+    .missionInner {
+        grid-template-columns: 1fr;
+        gap: 56px;
+    }
+}
+
+@media (max-width: 800px) {
+    .headContentHashtag h1 {
+        font-size: 56px;
+    }
+
+    .missionSection,
+    .pillarsSection {
+        padding: 4rem 2rem;
+    }
+
+    .missionHeading {
+        font-size: 36px;
+    }
+
+    .sectionHeading {
+        font-size: 36px;
+    }
+
+    .pillarsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .headContentHashtag h1 {
+        font-size: 40px;
+    }
+
+    .missionHeading {
+        font-size: 28px;
+    }
+}

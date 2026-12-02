@@ -34,6 +34,7 @@ import { Route as DirectorAdminIndexRouteImport } from './routes/directorAdmin/i
 import { Route as CounteringCorruptionIndexRouteImport } from './routes/counteringCorruption/index'
 import { Route as CorrespondenceIndexRouteImport } from './routes/correspondence/index'
 import { Route as CompanyReviewsIndexRouteImport } from './routes/companyReviews/index'
+import { Route as CollegeMissionIndexRouteImport } from './routes/collegeMission/index'
 import { Route as CollegeHistoryIndexRouteImport } from './routes/collegeHistory/index'
 import { Route as CharterIndexRouteImport } from './routes/charter/index'
 import { Route as AlumniAssociationIndexRouteImport } from './routes/alumniAssociation/index'
@@ -175,6 +176,11 @@ const CompanyReviewsIndexRoute = CompanyReviewsIndexRouteImport.update({
   path: '/companyReviews/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CollegeMissionIndexRoute = CollegeMissionIndexRouteImport.update({
+  id: '/collegeMission/',
+  path: '/collegeMission/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CollegeHistoryIndexRoute = CollegeHistoryIndexRouteImport.update({
   id: '/collegeHistory/',
   path: '/collegeHistory/',
@@ -257,6 +263,7 @@ export interface FileRoutesByFullPath {
   '/alumniAssociation': typeof AlumniAssociationIndexRoute
   '/charter': typeof CharterIndexRoute
   '/collegeHistory': typeof CollegeHistoryIndexRoute
+  '/collegeMission': typeof CollegeMissionIndexRoute
   '/companyReviews': typeof CompanyReviewsIndexRoute
   '/correspondence': typeof CorrespondenceIndexRoute
   '/counteringCorruption': typeof CounteringCorruptionIndexRoute
@@ -297,6 +304,7 @@ export interface FileRoutesByTo {
   '/alumniAssociation': typeof AlumniAssociationIndexRoute
   '/charter': typeof CharterIndexRoute
   '/collegeHistory': typeof CollegeHistoryIndexRoute
+  '/collegeMission': typeof CollegeMissionIndexRoute
   '/companyReviews': typeof CompanyReviewsIndexRoute
   '/correspondence': typeof CorrespondenceIndexRoute
   '/counteringCorruption': typeof CounteringCorruptionIndexRoute
@@ -338,6 +346,7 @@ export interface FileRoutesById {
   '/alumniAssociation/': typeof AlumniAssociationIndexRoute
   '/charter/': typeof CharterIndexRoute
   '/collegeHistory/': typeof CollegeHistoryIndexRoute
+  '/collegeMission/': typeof CollegeMissionIndexRoute
   '/companyReviews/': typeof CompanyReviewsIndexRoute
   '/correspondence/': typeof CorrespondenceIndexRoute
   '/counteringCorruption/': typeof CounteringCorruptionIndexRoute
@@ -380,6 +389,7 @@ export interface FileRouteTypes {
     | '/alumniAssociation'
     | '/charter'
     | '/collegeHistory'
+    | '/collegeMission'
     | '/companyReviews'
     | '/correspondence'
     | '/counteringCorruption'
@@ -420,6 +430,7 @@ export interface FileRouteTypes {
     | '/alumniAssociation'
     | '/charter'
     | '/collegeHistory'
+    | '/collegeMission'
     | '/companyReviews'
     | '/correspondence'
     | '/counteringCorruption'
@@ -460,6 +471,7 @@ export interface FileRouteTypes {
     | '/alumniAssociation/'
     | '/charter/'
     | '/collegeHistory/'
+    | '/collegeMission/'
     | '/companyReviews/'
     | '/correspondence/'
     | '/counteringCorruption/'
@@ -501,6 +513,7 @@ export interface RootRouteChildren {
   AlumniAssociationIndexRoute: typeof AlumniAssociationIndexRoute
   CharterIndexRoute: typeof CharterIndexRoute
   CollegeHistoryIndexRoute: typeof CollegeHistoryIndexRoute
+  CollegeMissionIndexRoute: typeof CollegeMissionIndexRoute
   CompanyReviewsIndexRoute: typeof CompanyReviewsIndexRoute
   CorrespondenceIndexRoute: typeof CorrespondenceIndexRoute
   CounteringCorruptionIndexRoute: typeof CounteringCorruptionIndexRoute
@@ -704,6 +717,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CompanyReviewsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/collegeMission/': {
+      id: '/collegeMission/'
+      path: '/collegeMission'
+      fullPath: '/collegeMission'
+      preLoaderRoute: typeof CollegeMissionIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/collegeHistory/': {
       id: '/collegeHistory/'
       path: '/collegeHistory'
@@ -813,6 +833,7 @@ const rootRouteChildren: RootRouteChildren = {
   AlumniAssociationIndexRoute: AlumniAssociationIndexRoute,
   CharterIndexRoute: CharterIndexRoute,
   CollegeHistoryIndexRoute: CollegeHistoryIndexRoute,
+  CollegeMissionIndexRoute: CollegeMissionIndexRoute,
   CompanyReviewsIndexRoute: CompanyReviewsIndexRoute,
   CorrespondenceIndexRoute: CorrespondenceIndexRoute,
   CounteringCorruptionIndexRoute: CounteringCorruptionIndexRoute,
