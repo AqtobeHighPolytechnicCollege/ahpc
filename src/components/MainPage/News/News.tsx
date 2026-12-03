@@ -33,28 +33,17 @@ export default function News () {
                         {newsList.slice(0, 4).map((item: any) => {
                             const {id} = item;
 
-                            // Получаем URL фото с учетом разных вариантов структуры
-                            const photoData = item.photo || item.Photo;
+                            const photo = item.photo;
                             let imageUrl = '';
-
-                            if (photoData) {
-                                // Если это объект с url
-                                if (photoData.url) {
-                                    imageUrl = photoData.url.startsWith('http')
-                                        ? photoData.url
-                                        : `${API_BASE_URL}${photoData.url}`;
-                                }
-                                // Если это массив (media library)
-                                else if (Array.isArray(photoData) && photoData.length > 0 && photoData[0].url) {
-                                    imageUrl = photoData[0].url.startsWith('http')
-                                        ? photoData[0].url
-                                        : `${API_BASE_URL}${photoData[0].url}`;
-                                }
+                            if (photo?.url) {
+                                imageUrl = photo.url.startsWith('http')
+                                    ? photo.url
+                                    : `${API_BASE_URL}${photo.url}`;
                             }
 
-                            const imageName = photoData?.name || photoData?.[0]?.name || 'news image';
+                            const imageName = photo?.alternativeText || photo?.name || 'news image';
                             const itemDate = item.date || '';
-                            const shortDescription = item.short_description || item.short_description || '';
+                            const shortDescription = item.short_description || '';
                             const title = item.title || '';
                             const nid = item.documentId;
 

@@ -41,7 +41,16 @@
       "Bash(Format-Table FullName)",
       "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\" -Recurse | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\('C:\\\\Users\\\\KIRILL\\\\Desktop\\\\ahpc\\\\public\\\\img\\\\', ''\\) })",
       "Bash(git stash *)",
-      "Bash(echo \"EXIT CODE: $?\")"
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(git diff *)",
+      "Bash(curl -s \"https://api.ahpc.edu.kz/api/newss?locale=ru&pagination%5BpageSize%5D=1&fields%5B0%5D=title&fields%5B1%5D=description&fields%5B2%5D=createdAt&populate%5Bcover%5D%5Bfields%5D%5B0%5D=url\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d, indent=2, ensure_ascii=False\\)\\)\")",
+      "Bash(curl -s \"https://api.ahpc.edu.kz/api/newss?locale=ru&pagination[pageSize]=1&fields[0]=title&fields[1]=description&fields[2]=createdAt&populate[cover][fields][0]=url\")",
+      "Bash(curl -v \"https://api.ahpc.edu.kz/api/newss?locale=ru&pagination%5BpageSize%5D=1\")",
+      "Bash(curl -s \"https://api.ahpc.edu.kz/api/newss?locale=ru&pagination%5BpageSize%5D=1&populate=*\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s \"https://api.ahpc.edu.kz/api/newss?locale=ru&pagination[pageSize]=1&populate=*\" -o response.json)",
+      "Bash(curl *)"
     ]
   }
 }

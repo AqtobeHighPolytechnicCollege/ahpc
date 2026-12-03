@@ -19,10 +19,8 @@ function NewsDetail() {
     const currentLang = i18n.language
 
     useEffect(() => {
-        console.log(`Запрос к API: /news/${newsId}`);
         fetchNewsItem(newsId, currentLang)
             .then((data) => {
-                console.log('Ответ от API:', data);
                 setNews(data);
             })
             .catch((err) => {
@@ -34,29 +32,18 @@ function NewsDetail() {
     if (error) return <div>{error}</div>;
     if (!news) return <div>Загрузка...</div>;
 
-    // Получаем URL фото с учетом разных вариантов структуры
-    const photoData = news.photo || news.Photo;
+    const photo = news.photo;
     let imageUrl = '';
-
-    if (photoData) {
-        // Если это объект с url
-        if (photoData.url) {
-            imageUrl = photoData.url.startsWith('http')
-                ? photoData.url
-                : `${API_BASE_URL}${photoData.url}`;
-        }
-        // Если это массив (media library)
-        else if (Array.isArray(photoData) && photoData.length > 0 && photoData[0].url) {
-            imageUrl = photoData[0].url.startsWith('http')
-                ? photoData[0].url
-                : `${API_BASE_URL}${photoData[0].url}`;
-        }
+    if (photo?.url) {
+        imageUrl = photo.url.startsWith('http')
+            ? photo.url
+            : `${API_BASE_URL}${photo.url}`;
     }
 
-    const imageName = photoData?.name || photoData?.[0]?.name || 'news image';
+    const imageName = photo?.alternativeText || photo?.name || 'news image';
     const title = news.title || '';
     const itemDate = news.date || '';
-    const article = news.arcticle || '';
+    const article = news.arcticle || news.short_description || '';
 
     return (
         <div className={styles.newsContainer}>

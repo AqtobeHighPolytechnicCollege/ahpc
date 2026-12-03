@@ -6,12 +6,12 @@ export async function fetchNewsList(locale: string) {
         sort: 'createdAt:desc',
         'pagination[pageSize]': '12',
         'fields[0]': 'title',
-        'fields[1]': 'description',
-        'fields[2]': 'slug',
+        'fields[1]': 'short_description',
+        'fields[2]': 'date',
         'fields[3]': 'createdAt',
-        'populate[cover][fields][0]': 'url',
-        'populate[cover][fields][1]': 'formats',
-        'populate[cover][fields][2]': 'alternativeText',
+        'populate[photo][fields][0]': 'url',
+        'populate[photo][fields][1]': 'formats',
+        'populate[photo][fields][2]': 'alternativeText',
     });
     const response = await fetch(`${API_BASE}/newss?${params}`);
     if (!response.ok) throw new Error('Ошибка при загрузке новостей');
@@ -23,12 +23,12 @@ export async function fetchNewsItem(newsId: string | undefined, locale: string) 
     const params = new URLSearchParams({
         locale,
         'fields[0]': 'title',
-        'fields[1]': 'description',
-        'fields[2]': 'content',
-        'fields[3]': 'createdAt',
-        'populate[cover][fields][0]': 'url',
-        'populate[cover][fields][1]': 'formats',
-        'populate[cover][fields][2]': 'alternativeText',
+        'fields[1]': 'short_description',
+        'fields[2]': 'arcticle',
+        'fields[3]': 'date',
+        'populate[photo][fields][0]': 'url',
+        'populate[photo][fields][1]': 'formats',
+        'populate[photo][fields][2]': 'alternativeText',
     });
     const response = await fetch(`${API_BASE}/newss/${newsId}?${params}`);
     if (!response.ok) throw new Error('Ошибка при загрузке новости');

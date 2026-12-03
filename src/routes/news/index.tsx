@@ -24,7 +24,6 @@ function NewsPage() {
     useEffect(() => {
         fetchNewsList(currentLang)
             .then((data) => {
-                console.log('Полученные данные:', data);
                 setNewsList(data);
             })
             .catch(() => setError('Ошибка при загрузке новостей'));
@@ -33,12 +32,9 @@ function NewsPage() {
     // Функция фильтрации новостей
     const filteredList = newsList
         ? newsList.filter((item: any) => {
-            // Проверяем разные варианты названия поля
-            const article = item.article || item.article || '';
             const title = item.title || '';
-            const shortDesc = item.short_description || item.short_description || '';
-
-            const searchText = `${article} ${title} ${shortDesc}`.toLowerCase();
+            const shortDesc = item.short_description || '';
+            const searchText = `${title} ${shortDesc}`.toLowerCase();
             return searchText.includes(query.toLowerCase());
         })
         : [];
@@ -92,29 +88,18 @@ function NewsPage() {
                     {filteredList.map((item: any) => {
                         const {id} = item;
 
-                        // Получаем URL фото с учетом разных вариантов структуры
-                        const photoData = item.photo || item.Photo;
+                        const photo = item.photo;
                         let imageUrl = '';
-
-                        if (photoData) {
-                            // Если это объект с url
-                            if (photoData.url) {
-                                imageUrl = photoData.url.startsWith('http')
-                                    ? photoData.url
-                                    : `${API_BASE_URL}${photoData.url}`;
-                            }
-                            // Если это массив (media library)
-                            else if (Array.isArray(photoData) && photoData.length > 0 && photoData[0].url) {
-                                imageUrl = photoData[0].url.startsWith('http')
-                                    ? photoData[0].url
-                                    : `${API_BASE_URL}${photoData[0].url}`;
-                            }
+                        if (photo?.url) {
+                            imageUrl = photo.url.startsWith('http')
+                                ? photo.url
+                                : `${API_BASE_URL}${photo.url}`;
                         }
 
-                        const imageName = photoData?.name || photoData?.[0]?.name || 'news image';
-                        const article = item.article || item.Article || '';
-                        const itemDate = item.date || item.Date || '';
-                        const shortDescription = item.short_description || item.Short_description || '';
+                        const imageName = photo?.alternativeText || photo?.name || 'news image';
+                        const title = item.title || '';
+                        const itemDate = item.date || '';
+                        const shortDescription = item.short_description || '';
                         const nid = item.documentId;
 
                         return (
@@ -130,7 +115,7 @@ function NewsPage() {
                                             {itemDate}
                                         </div>
                                         <div className={styles.newsTitle}>
-                                            {article}
+                                            {title}
                                         </div>
                                         <div className={styles.newsSubtitle}>
                                             {shortDescription}
