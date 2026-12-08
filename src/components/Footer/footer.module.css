@@ -56,6 +56,12 @@
     opacity: 70%;
 }
 
+.ftrInfoBlockInfo li a,
+.ftrInfoBlockInfoContact li a {
+    color: #f0f0f0;
+    text-decoration: none;
+}
+
 .ftrContentSM {
     display: flex;
     align-items: center;

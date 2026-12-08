@@ -94,7 +94,7 @@ export default function Header() {
 
                 <div className="logo">
                     <Link className="logo" to={`/`}>
-                        <img src="/img/logo.png" alt="Актюбинский высший политехнический колледж" width={60} height={60} />
+                        <img src="/img/logo.png" alt="Актюбинский высший политехнический колледж" />
                     </Link>
                 </div>
 
