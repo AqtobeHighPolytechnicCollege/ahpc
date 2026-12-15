@@ -1,9 +1,10 @@
 const API_BASE = 'https://api.ahpc.edu.kz/api';
 
-export async function fetchNewsList(locale: string) {
+export async function fetchNewsList(locale: string, page = 1, search = '') {
     const params = new URLSearchParams({
         locale,
         sort: 'createdAt:desc',
+        'pagination[page]': String(page),
         'pagination[pageSize]': '12',
         'fields[0]': 'title',
         'fields[1]': 'short_description',
@@ -13,10 +14,14 @@ export async function fetchNewsList(locale: string) {
         'populate[photo][fields][1]': 'formats',
         'populate[photo][fields][2]': 'alternativeText',
     });
+    if (search) {
+        params.append('filters[$or][0][title][$containsi]', search);
+        params.append('filters[$or][1][short_description][$containsi]', search);
+    }
     const response = await fetch(`${API_BASE}/newss?${params}`);
     if (!response.ok) throw new Error('Ошибка при загрузке новостей');
     const data = await response.json();
-    return data.data;
+    return { data: data.data, pagination: data.meta.pagination };
 }
 
 export async function fetchNewsItem(newsId: string | undefined, locale: string) {

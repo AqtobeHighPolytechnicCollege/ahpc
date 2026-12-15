@@ -15,7 +15,7 @@ export default function News () {
 
     useEffect(() => {
         fetchNewsList(currentLang)
-            .then((data) => {
+            .then(({ data }) => {
                 setNewsList(data)
             })
             .catch(() => setError('Ошибка при загрузке новостей'));
